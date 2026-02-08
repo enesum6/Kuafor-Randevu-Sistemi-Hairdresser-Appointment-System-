@@ -1,0 +1,1 @@
+Kuaför randevu sistemi .Net blazor kullanılarak oluşturuldu Buradan randevu almak isteyen müşterilerin randevusu oluşuturulabilir, iptaledilebilir, güncellenebilir ve düzenlenebilir. This Hairdresser Appointment System was created using .Net
